@@ -1,0 +1,21 @@
+{
+  "name": "supermarket-pos-system",
+  "version": "1.0.0",
+  "description": "Full-scale Enterprise Supermarket POS and Management System",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "build": "cd client && npm install && npm run build",
+    "postinstall": "cd server && npm install"
+  },
+  "keywords": [
+    "pos",
+    "supermarket",
+    "retail",
+    "inventory",
+    "nodejs",
+    "react"
+  ],
+  "author": "Abdelrahman Ahmed",
+  "license": "ISC"
+}
